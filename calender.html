@@ -4,9 +4,59 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calender</title>
+    <style>
+        .h11{
+            /* display: flex;
+            justify-content: center; */
+        }
+        .calender{
+            /* width: 50%;
+            height: 9em; */
+            display: grid;
+            border-radius: 5px; 
+            grid-template-columns: repeat(7, 1fr);
+            grid-template-rows: 30px repeat(5, 50px);
+            /* background-image: url(./BEAF1D0D-BA55-4D76-AFB8-67A7B3C730E5.jpeg); */
+            row-gap: 20px;
+            column-gap: 10px;
+        }
+        .date, .day{
+         background-color: skyblue; 
+         border-radius: 5px; 
+        
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         font-size: 1.5em;
+        }
+        .dateee{
+             background-color: rgb(215, 204, 204); 
+         border-radius: 5px; 
+        
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         font-size: 1.5em;
+        }
+        .day{
+            /* font-style: oblique; */
+            background-color: lightgray;
+            font-size: 1em;
+        }
+    </style>
 </head>
 <body>
+    <h1 class="h11">
+        2026 Feb
+    </h1>
     <div class="calender">
+        <div class="day">SUN</div>
+        <div class="day">MON</div>
+        <div class="day">TUE</div>
+        <div class="day">WED</div>
+        <div class="day">THU</div>
+        <div class="day">FRI</div>
+        <div class="day">SAT</div>
         <div class="date">1</div>
         <div class="date">2</div>
         <div class="date">3</div>
@@ -35,13 +85,13 @@
         <div class="date">26</div>
         <div class="date">27</div>
         <div class="date">28</div>
-        <div class="date">29</div>
-        <div class="date">30</div>
-        <div class="date">31</div>
-        <div class="date">32</div>
-        <div class="date">33</div>
-        <div class="date">34</div>
-        <div class="date">35</div>
+        <div class="dateee">1</div>
+        <div class="dateee">2</div>
+        <div class="dateee">3</div>
+        <div class="dateee">4</div>
+        <div class="dateee">5</div>
+        <div class="dateee">6</div>
+        <div class="dateee">7</div>
     </div>
 </body>
 </html>
